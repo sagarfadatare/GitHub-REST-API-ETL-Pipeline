@@ -1,5 +1,20 @@
+# Virtual Environment
 venv/
-.env
-logs/
-data/
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Environment variables (IMPORTANT - keeps secrets safe!)
+.env
+
+# Logs
+logs/
+*.log
+
+
+
+# OS files
+.DS_Store
+Thumbs.db
